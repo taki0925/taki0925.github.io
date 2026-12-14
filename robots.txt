@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 天福 GEO 部落格（專案站）
+Sitemap: https://taki0925.github.io/tfbio-geo-blog/sitemap.xml
+
+# LLMs & AI Search Index
+# https://taki0925.github.io/tfbio-geo-blog/llms.txt
